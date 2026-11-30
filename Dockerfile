@@ -25,7 +25,7 @@ FROM oven/bun:1.4-debian AS bun-stage
 FROM base AS npm-builder
 
 ARG OPENCHAMBER_VERSION=2.8.1
-ARG OPENCODE_VERSION=2.4.2
+ARG OPENCODE_VERSION=2.4.3
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends build-essential && \

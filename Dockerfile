@@ -24,7 +24,7 @@ FROM oven/bun:1.4-debian AS bun-stage
 # Stage 3: install @openchamber/web + opencode v2 binary into /npm-global
 FROM base AS npm-builder
 
-ARG OPENCHAMBER_VERSION=2.11.2
+ARG OPENCHAMBER_VERSION=2.12.1
 ARG OPENCODE_VERSION=2.6.7
 
 RUN apt-get update && \
